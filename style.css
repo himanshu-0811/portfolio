@@ -243,7 +243,7 @@ section {
 
 #about p {
     color: #9ca3af;
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.8;
     max-width: 600px;
     font-weight: 400;
@@ -258,7 +258,7 @@ section {
 }
 
 #about {
-    padding-top: 60px;
+    padding-top: 50px;
     font-family: 'Inter', sans-serif;
     display: flex;
     flex-direction: column;
@@ -266,6 +266,18 @@ section {
     align-items: center;
     text-align: center;
     min-height: 50vh;
+}
+
+#about-text span {
+    opacity: 0;
+    display: inline-block;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+#about-text span.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 /* ================= SKILLS ================= */
@@ -277,6 +289,7 @@ section {
     text-align: center;
     position: relative;
     overflow: hidden;
+    padding-top: 40px;
 }
 
 #skills h2 {

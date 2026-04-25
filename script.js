@@ -57,3 +57,30 @@ window.addEventListener('scroll', () => {
         }
     });
 });
+
+const aboutText = document.getElementById("about-text");
+
+const words = aboutText.innerText.split(" ");
+aboutText.innerHTML = words.map(word => `<span>${word}</span>`).join(" ");
+
+const spans = aboutText.querySelectorAll("span");
+
+let animated = false;
+
+function animateAbout() {
+    if (animated) return;
+
+    const rect = aboutText.getBoundingClientRect();
+
+    if (rect.top < window.innerHeight - 100) {
+        spans.forEach((span, index) => {
+            setTimeout(() => {
+                span.classList.add("show");
+            }, index * 65); 
+        });
+
+        animated = true;
+    }
+}
+
+window.addEventListener("scroll", animateAbout);
