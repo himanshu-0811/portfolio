@@ -517,6 +517,7 @@ li {
 
 .exp-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(126, 241, 84, 0.3);
 }
 
 /* LEFT TEXT */
